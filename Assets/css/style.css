@@ -1,0 +1,215 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+  /* 1 rem = 10px */
+}
+.container {
+  width: 794px;
+  height: 1074px;
+  margin: 0 auto;
+  border: 2px solid black;
+  background: white;
+  display: flex;
+  border-radius: 5px;
+}
+.cv--left {
+  width: 34rem;
+  background-color: rgb(250, 254, 142);
+}
+.anh--avt {
+  margin: 35px;
+  width: 270px;
+  height: 270px;
+  border: 1.5px solid black;
+  border-radius: 999px;
+  object-fit: cover;
+}
+/* name */
+.cv--left__name {
+  height: 160px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  flex-direction: column;
+  gap: 30px;
+}
+h1.cv__name {
+  color: white;
+  font-size: 3rem;
+}
+h2.cv__gt,
+h2.cv__sn {
+  font-size: 2.5rem;
+  color: white;
+}
+.cv--left__contact {
+  height: 250px;
+  background-color: aquamarine;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+h1.contact {
+  margin-top: 30px;
+  font-size: 30px;
+}
+.cv__contact {
+  margin-top: 15px;
+  margin-left: 30px;
+  font-size: 25px;
+}
+.cv--skill {
+  height: 321px;
+  background-color: black;
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+.cv--skill__list {
+  color: white;
+}
+h1.skill__header {
+  margin-top: 30px;
+  font-size: 30px;
+  color: white;
+}
+.cv--skill__list {
+  margin-top: 25px;
+  margin-left: 30px;
+  font-size: 25px;
+}
+/* right */
+.cv--right {
+  width: 79.4rem - 34rem;
+}
+.cv__muctieu {
+  width: 374px;
+}
+.cv--right__container {
+  margin-left: 40px;
+}
+h1.muctieu {
+  font-size: 30px;
+  margin-top: 35px;
+  font-weight: bold;
+}
+.muctieu__list {
+  margin-top: 25px;
+  font-size: 25px;
+}
+.cv__hocvan {
+  display: flex;
+  width: 374px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+h1.hocvan {
+  font-size: 30px;
+  margin-top: 30px;
+  font-weight: bold;
+}
+.cv__hocvan .namhoc {
+  margin-top: 10px;
+  width: 350px;
+  height: 40px;
+  background-color: rgb(247 247 246);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+h2.cv__year {
+  font-size: 20px;
+}
+.timeline {
+  position: relative;
+  width: 374px;
+}
+.timeline-container {
+  padding-left: 20px;
+}
+
+/* time line*/
+.timeline-container::before {
+  margin-top: 20px;
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0px;
+  width: 4px;
+  height: 190px;
+  background-color: #007bff;
+  border-radius: 25px;
+}
+.timeline-item {
+  margin-top: 25px;
+  margin-left: 15px;
+}
+h2.cu-nhan {
+  font-size: 30px;
+  font-weight: bold;
+  color: rgb(44, 191, 240);
+}
+.hocvan__list {
+  margin-top: 15px;
+  font-size: 25px;
+}
+strong {
+  font-weight: bold;
+}
+.it__left {
+  width: 187px;
+}
+.it__container {
+  display: flex;
+}
+.cv__tinhoc {
+  margin-top: 50px;
+  flex-direction: column;
+  display: flex;
+  /* align-items: center;
+  justify-content: center; */
+}
+h1.cv__it {
+  font-weight: bold;
+  font-size: 30px;
+  color: black;
+}
+.it__list {
+  font-size: 25px;
+  margin-top: 25px;
+}
+.it__right {
+  width: 187px;
+  margin-left: 55px;
+}
+.it--right__list {
+  font-size: 25px;
+  margin-top: 24px;
+  /* color: ; */
+}
+.it--right__list4 {
+  font-size: 25px;
+  margin-top: 50px;
+}
+/* sở thích */
+.cv__sothich {
+  margin-top: 30px;
+}
+h1.cv__hobby {
+  font-size: 30px;
+  color: black;
+  font-weight: bold;
+}
+.hobby__list {
+  margin-top: 20px;
+  font-size: 25px;
+}
